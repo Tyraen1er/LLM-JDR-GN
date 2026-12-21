@@ -1,0 +1,3 @@
+# Journal — Claire Montfort
+
+*(Ajouter l’entrée `E000` à la réception du dossier de départ.)*
