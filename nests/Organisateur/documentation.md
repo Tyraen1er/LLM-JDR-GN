@@ -9,11 +9,12 @@ Le nid sert de point de départ à la préparation d’une partie. Sur la branch
 - [Guide d’incarnation](documentation/incarnation.md)
 - [Accès et journaux](documentation/acces-et-journaux.md)
 - [Intrigue et résolution réservées au maître du jeu](content/intrigue.md)
-- [État de départ et distribution](content/etat.md)
+- [État de clôture](content/etat.md)
 - [Fil commun](content/fil-public.md) et [journal d’arbitrage](content/journal.md)
 - [Essais à blanc](content/essais.md)
+- [Dénouement](content/denouement.md), [récit grand public](content/recit.md) et [bilan de conception](content/bilan.md)
 
-Les quatre nids de personnage figurent sur le canevas. Le maître du jeu incarne Mireille Armand et administre les trois lieux en mode léger. Les fichiers d’état et de réception sont initialisés hors partie. Le protocole de lancement indique les écritures à effectuer au signal de l’utilisateur.
+La partie est close à minuit. Les réceptions de chaque personnage et le journal permettent de retrouver les informations dont disposait chacun, notamment pour l’aveu dans l’Atelier et la rectification du dépôt au Foyer.
 
 ## Guides communs
 
