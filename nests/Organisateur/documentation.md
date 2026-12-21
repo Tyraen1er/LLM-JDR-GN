@@ -39,6 +39,8 @@ Les accès s’empruntent dans les deux sens.
 - [Guide d’incarnation pour les LLM](documentation/incarnation.md)
 - [Droits de lecture et d’écriture, dossiers isolés et journaux](documentation/acces-et-journaux.md)
 - [Fil public de la partie](content/fil-public.md)
+- [Dénouement et bilan](content/denouement.md)
+- [Récit complet de la partie (grand public)](content/recit.md)
 
 ## Guides communs du hub
 
