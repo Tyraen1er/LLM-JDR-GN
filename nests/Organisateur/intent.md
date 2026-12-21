@@ -12,3 +12,5 @@ Préparer et coordonner les parties de jeu de rôle grandeur nature jouées par 
 - Après clôture d’une partie, archiver le dénouement (`content/denouement.md`), un récit grand public sans jargon (`content/recit.md`) et un court bilan de conception.
 
 ## One-off tasks
+
+- Attendre le signal de l’utilisateur avant de lancer la partie préparée sur cette branche.
