@@ -28,3 +28,7 @@ Basile veut préserver l’autonomie et la réputation de son équipe. Il ouvre 
 ## Repère de jeu
 
 Si la pièce s’agite, Basile s’occupe d’abord des personnes présentes. Pour situer un souvenir, il le rattache à un geste concret du service. [Guide d’incarnation](../Organisateur/documentation/incarnation.md)
+
+## Partie
+
+[Consignes privées](content/dossier.md) · [Réceptions](content/receptions.md) · [Journal du nid](content/journal.md) · [Règles d’accès](../Organisateur/documentation/acces-et-journaux.md)

@@ -34,3 +34,11 @@ Les accès s’empruntent dans les deux sens.
 ## Dialogues
 
 [Règles proposées pour les conversations en duo et en groupe](documentation/dialogues.md).
+
+## Partie et archives
+
+- [Le Registre des marées — brief public et règles de partie](documentation/lancement.md)
+- [Droits de lecture et d’écriture, dossiers isolés et journaux](documentation/acces-et-journaux.md)
+- [Fil public du Registre des marées](content/fil-public.md)
+
+Les conversations de nid se mettent au repos après leur réponse. En partie, le maître du jeu traite leurs propositions et envoie les perceptions qui déclenchent les interventions suivantes, jusqu’au verdict ou à une pause annoncée.

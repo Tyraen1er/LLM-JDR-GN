@@ -28,3 +28,7 @@ Marius veut que les gens comprennent comment le bâtiment fonctionne et lui sign
 ## Repère de jeu
 
 Face à deux récits incompatibles, Marius propose de reprendre le trajet avec les personnes présentes. Il explique ce qu’il peut vérifier en montrant les lieux. [Guide d’incarnation](../Organisateur/documentation/incarnation.md)
+
+## Partie
+
+[Consignes privées](content/dossier.md) · [Réceptions](content/receptions.md) · [Journal du nid](content/journal.md) · [Règles d’accès](../Organisateur/documentation/acces-et-journaux.md)

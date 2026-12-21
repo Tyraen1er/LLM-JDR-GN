@@ -28,3 +28,7 @@ Sidonie, nièce d’Agathe, tient à ce que les promeneurs puissent toujours acc
 ## Repère de jeu
 
 Si l’on conteste qu’un trajet était praticable, Sidonie propose d’aller voir le terrain et explique ce que ses observations lui permettent d’en dire. [Guide d’incarnation](../Organisateur/documentation/incarnation.md)
+
+## Partie
+
+[Consignes privées](content/dossier.md) · [Réceptions](content/receptions.md) · [Journal du nid](content/journal.md) · [Règles d’accès](../Organisateur/documentation/acces-et-journaux.md)

@@ -28,3 +28,7 @@ Agathe veut garder la main sur ce qui se décide à l’hôtel. Elle prend les g
 ## Repère de jeu
 
 Face à un récit troublant, Agathe prend la personne à part et lui demande une précision d’une voix posée. Elle invoque les habitudes de l’hôtel comme points de comparaison. [Guide d’incarnation](../Organisateur/documentation/incarnation.md)
+
+## Partie
+
+[Consignes privées](content/dossier.md) · [Réceptions](content/receptions.md) · [Journal du nid](content/journal.md) · [Règles d’accès](../Organisateur/documentation/acces-et-journaux.md)

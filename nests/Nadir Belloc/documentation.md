@@ -28,3 +28,7 @@ Nadir veut réaliser un portrait sonore de l’hôtel avec les personnes qui y v
 ## Repère de jeu
 
 Si deux témoins ont entendu des choses différentes, Nadir commence par leur demander où ils se tenaient. Un bruit qui l’alarme peut le faire reculer avant qu’il reprenne l’écoute. [Guide d’incarnation](../Organisateur/documentation/incarnation.md)
+
+## Partie
+
+[Consignes privées](content/dossier.md) · [Réceptions](content/receptions.md) · [Journal du nid](content/journal.md) · [Règles d’accès](../Organisateur/documentation/acces-et-journaux.md)

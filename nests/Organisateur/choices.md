@@ -14,6 +14,10 @@ Un système de jets donnerait une place explicite au hasard et demanderait une �
 
 ## Projects on hold
 
-### Intrigue
+### Bilan facultatif de fin de partie
 
-L’écriture du scénario viendra après la préparation des personnages et des lieux.
+Après la révélation, demander à chaque personnage un indice qui l’a convaincu et un moment où il a manqué d’informations. Le maître du jeu peut s’en servir pour ajuster les indices et les règles de dialogue après l’essai.
+
+### Continuité si un agent est indisponible
+
+Confier temporairement le nid au maître du jeu en appliquant son dernier journal. Pour un personnage, privilégier les actions ordinaires et conserver les décisions importantes pour son retour. Pour un lieu, répondre aux demandes d’observation avec le dossier existant.

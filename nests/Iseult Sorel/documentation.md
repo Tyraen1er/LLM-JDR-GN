@@ -28,3 +28,7 @@ Iseult veut dresser un inventaire défendable de ce qu’on lui montre à l’h�
 ## Repère de jeu
 
 Si l’on affirme qu’un objet a été déplacé, Iseult demande qui l’a vu à sa place précédente. Elle donne ensuite à chacun le temps de décrire ce qu’il a observé. [Guide d’incarnation](../Organisateur/documentation/incarnation.md)
+
+## Partie
+
+[Consignes privées](content/dossier.md) · [Réceptions](content/receptions.md) · [Journal du nid](content/journal.md) · [Règles d’accès](../Organisateur/documentation/acces-et-journaux.md)
