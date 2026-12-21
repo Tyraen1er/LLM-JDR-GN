@@ -8,6 +8,7 @@
 ## Ce qui a bien fonctionné
 
 - Voix, rythme, apartés et respect des règles :
+- Équilibre entre enquête factuelle et jeu relationnel *(principes en cours de test)* :
 - Témoin de secours (stade atteint, déclencheur utilisé) :
 - Moments de bascule et dilemmes joués :
 

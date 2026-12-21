@@ -10,6 +10,8 @@ L’état de jeu comprend la position des personnages, l’emplacement ou le dé
 
 Le LLM reprend le registre, le rythme et les habitudes de son personnage. Il choisit ses actions selon ses motivations, ses aptitudes et la situation. Il distingue les faits qu’il a observés, ce qu’on lui rapporte et ses hypothèses. Une tentative d’influence laisse à l’interlocuteur le choix de sa réaction.
 
+*(En cours de test)* Un personnage n’agit pas en enquêteur neutre : il porte aussi ses attachements, ses loyautés, ses fiertés et un objectif relationnel propre, qui peuvent le conduire à protéger un proche, douter d’une preuve ou privilégier un tête-à-tête plutôt qu’une fouille. Le scénario peut également ouvrir par 1 ou 2 tours d’échanges sociaux avant l’événement déclencheur.
+
 | Caractéristique | Ce qu’elle couvre |
 | --- | --- |
 | **Corps** | Endurance, réflexes, résistance aux chocs physiques et au froid. |

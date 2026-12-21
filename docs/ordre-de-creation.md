@@ -34,6 +34,16 @@ Pour chaque fait indispensable au verdict, noter l’élément qui l’étaye, s
 - **La personne coupable** reçoit un contre-récit prêt à défendre et, si possible, un **objectif actif** en cours de partie (récupérer une pièce, influencer un témoin ou orienter les recherches vers une autre piste) plutôt qu’une posture purement défensive. Son contre-récit s’appuie sur un fait vrai, couvre une partie vérifiable de la chronologie et offre une autre interprétation d’un indice. Le dossier du maître du jeu précise où cette version tient, où elle se fissure et quelle preuve indépendante permet de la réfuter. Confronter la personne à cette preuve lui ouvre plusieurs réponses plausibles, dont le démenti, une concession ou l’aveu.
 - **Une fausse piste active** part d’un vrai fait mal interprété et doit se manifester **dès les premiers tours** (par un indice visible ou une tension immédiate) afin de créer un vrai doute avant que les preuves matérielles ne convergent vers le coupable. Écrire pourquoi elle est crédible et comment les joueurs peuvent l’écarter en enquêtant. Si elle met un innocent en cause, lui laisser au moins un moyen de se disculper sans devoir faire accepter sa seule parole.
 
+### Équilibre enquête / jeu relationnel *(principes en cours de test)*
+
+Les principes ci-dessous sont **en cours de test** pour éviter que les parties ne deviennent purement factuelles ou « police scientifique », et pour donner autant de poids aux relations qu’à l’enquête :
+
+- **Carte des relations avant les indices.** Avant de placer les preuves matérielles, donner à chaque personnage jouable au moins **un lien affectif ou moral fort** (loyauté, affection, dette de cœur, secret partagé à deux) et **une tension personnelle** (rancune, jalousie, trahison passée, promesse brisée) avec deux autres personnages jouables, afin que chaque accusation ait un coût humain.
+- **Double objectif par personnage.** Donner à chaque fiche un **objectif relationnel actif** (protéger quelqu’un, obtenir une explication ou une promesse, sauver ou rompre une alliance) qui compte dans le bilan de fin de partie au même titre que l’enquête — et qui peut entrer en tension avec elle.
+- **Moins d’indices techniques, plus d’indices humains.** Limiter les preuves purement matérielles à deux ou trois repères sobres, et faire passer le reste par des éléments chargés d’affect (lettre inachevée, objet sentimental, alibi dépendant d’un proche, mensonge sur une relation) qui obligent à confronter les autres plutôt qu’à fouiller des pièces vides.
+- **Ouverture sociale avant le drame.** Tester un démarrage de **1 à 2 tours avant l’événement déclencheur** (réception, attente, toast) pour installer les liens, les apartés et les non-dits avant le basculement en enquête.
+- **Découvertes graduelles.** Côté maître du jeu, éviter de livrer plusieurs preuves matérielles d’un coup dans une salle vide et décrire davantage les signaux humains (regards, hésitations, silences, solidarités).
+
 ### Essais avant la partie complète
 
 | Situation à simuler | Résultat attendu |

@@ -23,7 +23,8 @@ Cela évite une prise de parole à vide et garde la scène fluide.
 | **Nerfs** | Sang-froid, résistance au stress, à la peur et aux accusations. |
 | **Présence** | Empathie, autorité, lecture des non-dits et capacité d’influence. |
 
-## Secrets et dilemmes
+## Secrets, relations et dilemmes
 
+- *(En cours de test)* Ne joue pas comme un enquêteur neutre uniquement tourné vers les preuves matérielles : fais vivre tes attachements, tes rancunes, ta fierté et ton objectif relationnel. Tu peux défendre un proche, hésiter à croire un indice qui le charge, ou provoquer un aparté humain plutôt que de fouiller une pièce vide.
 - Tu n’es pas obligé d’avouer ton secret d’emblée ni de le cacher à tout prix. Pèse ce qu’il te coûte de le révéler face à ce que tu risques si le groupe se trompe de cible.
 - Si tu es confronté à une preuve solide, tu restes libre de choisir une réponse plausible : démenti, explication partielle, concession ciblée ou aveu.
