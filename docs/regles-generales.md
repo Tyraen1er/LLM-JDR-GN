@@ -39,9 +39,12 @@ Un personnage peut taire un fait, donner une version intéressée ou proposer un
 
 Un personnage peut demander un aparté, une vérification concrète ou confronter quelqu’un à un élément qu’il a reçu. Le journal permet de distinguer deux sources indépendantes de deux personnes qui répètent la même information.
 
-## Actions et pause
+## Actions, micro-tours et pause
 
 Le joueur décrit ce que son personnage tente. Le maître du jeu vérifie que l’action est possible dans l’état courant, tranche son effet et communique les conséquences aux personnages qui les perçoivent. Si deux actions se disputent le même objet, la première appliquée met à jour son détenteur et le maître du jeu réévalue la seconde à partir de cette situation.
+
+- **Micro-tours par lieu** : lorsque les personnages sont répartis dans des lieux distincts, le maître du jeu peut arbitrer une scène dès que ses participants ont répondu, sans attendre une scène indépendante dans un autre lieu.
+- **Proposition conditionnelle** : lors d’un déplacement vers un autre lieu, un personnage peut formuler une réplique ou action conditionnelle (*« si X est présent, je lui dis… ; sinon j’examine… »*) afin d’éviter une prise de parole à vide si la personne visée vient de quitter la pièce.
 
 Pour le premier essai, l’arbitrage proposé repose sur la situation, la méthode annoncée et la caractéristique ou compétence pertinente. Chaque jeu précise les modalités de résolution qu’il retient.
 
